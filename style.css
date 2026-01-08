@@ -1,0 +1,354 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background : #FFFFF0;
+}
+ 
+.header {
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top : 0;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #3D2B1F, #6E4B2E);
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-bottom: 20px;
+  padding: 0 32px;
+  min-height: 90px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.header img {
+  display: block;
+  align-items: center;
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  border: #F7E7CE 3px solid;
+}
+
+.header > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.header h1 {
+  color:#F7E7CE;
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color:#F7E7CE;
+}
+ /* Контейнер майстра  */
+.container {
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  gap: 20px; 
+}
+
+.master-card {
+  width: 720px;
+  background: #F7E7CE;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+
+.IMG_3014 {
+  width: auto;
+  height: 250px;
+  border-radius: 200px;
+  border: #ffd700 5px solid;
+}
+.location img {
+  width: auto;
+  height: 35px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.location a {
+  display: line;
+  padding: 10px;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+.button-tell {
+  background:linear-gradient(90deg, #3D2B1F, #6E4B2E); 
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 10px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+.button-inst {
+  background: linear-gradient(90deg, #b5fffc, #ffdee9, #b5fffc); /* Instagram color */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 10px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.button-inst img {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
+/* Послуги */
+.services {
+  flex: 1;
+  background: #F7E7CE;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.selectable-service {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 18px;
+}
+
+.selectable-service input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.checkmark {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  height: 20px;
+  width: 20px;
+  background-color: #eee;
+  border-radius: 50%;
+  border: 2px solid #3D2B1F;
+}
+
+.selectable-service input[type="radio"]:checked ~ .checkmark {
+  background-color: black;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.selectable-service input[type="radio"]:checked ~ .checkmark:after {
+  display: block;
+}
+
+.selectable-service .checkmark:after {
+  left: 6px;
+  top: 3px;
+  width: 6px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+  content: "";
+  position: absolute;
+}
+
+/* Календар та час */
+.divider {
+  background-color: #F7E7CE;
+  width: 720px;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  gap: 20px; 
+}
+.calendar-container {
+  background: linear-gradient(90deg, #b5fffc, #ffdee9);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  width: 550px;
+  text-align: center;
+}
+
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.day {
+  padding: 12px;
+  background: #e8f0fe;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  white-space: pre-line;
+}
+
+.day:hover {
+  background: #cfe0fc;
+}
+
+.day.selected {
+  background: #4a90e2;
+  color: white;
+  font-weight: bold;
+}
+
+#time-picker {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.time-slot {
+  padding: 12px;
+  background: #e8f0fe;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.time-slot:hover {
+  background: #cfe0fc;
+}
+
+.time-slot.selected {
+  background: #4a90e2;
+  color: white;
+  font-weight: bold;
+}
+
+#selected-time, #selected-date {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Форма */
+
+.name-client, .tell-client {
+  width: 200px;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  background:linear-gradient(90deg, #b5fffc, #ffdee9, #b5fffc) ;
+}
+
+.submit {
+  background: linear-gradient(90deg, #3D2B1F, #6E4B2E); 
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 10px 150px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+ /* Підвал */
+.footer {
+  background: linear-gradient(90deg, #b5fffc, #ffdee9);
+  padding: 30px 30px 10px;
+  color: #333;
+  margin-top: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+  border-radius: 15px;
+}
+
+.footer-container {
+  width: 700px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center
+}
+
+.footer h2 {
+  color: #d6336c;
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #d6336c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  padding-top: 10px;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+  .header, .container, .divider, .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .master-card, .services, .calendar-container {
+    width: 100%;
+  }
+  
+  .footer-container {
+    width: 100%;
+  }
+}
